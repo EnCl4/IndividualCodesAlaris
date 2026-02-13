@@ -1,0 +1,9 @@
+../Core/Src/ms5611.c:21:13:MS5611_CS_Low	1
+../Core/Src/ms5611.c:22:13:MS5611_CS_High	1
+../Core/Src/ms5611.c:24:26:MS5611_WriteCmd	1
+../Core/Src/ms5611.c:32:26:MS5611_ReadADC	1
+../Core/Src/ms5611.c:46:19:MS5611_Init	2
+../Core/Src/ms5611.c:75:19:MS5611_Read	1
+../Core/Src/ms5611.c:102:7:MS5611_GetTemperatureC	1
+../Core/Src/ms5611.c:107:7:MS5611_GetPressurePa	1
+../Core/Src/ms5611.c:112:7:MS5611_GetAltitudeM	1

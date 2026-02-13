@@ -1,0 +1,13 @@
+../Core/Src/main.c:62:5:_write	1
+../Core/Src/main.c:84:6:ICM_WriteReg	1
+../Core/Src/main.c:89:6:ICM_ReadReg	1
+../Core/Src/main.c:94:6:ICM_SelectBank	1
+../Core/Src/main.c:100:9:ICM20948_Init	2
+../Core/Src/main.c:141:6:ICM20948_ReadAccel	1
+../Core/Src/main.c:166:6:Compute_Attitude	1
+../Core/Src/main.c:186:5:main	2
+../Core/Src/main.c:245:6:SystemClock_Config	3
+../Core/Src/main.c:291:13:MX_I2C1_Init	2
+../Core/Src/main.c:325:13:MX_USART1_UART_Init	2
+../Core/Src/main.c:358:13:MX_GPIO_Init	1
+../Core/Src/main.c:382:6:Error_Handler	1
